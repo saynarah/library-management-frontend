@@ -1,3 +1,38 @@
+
+# Frontend application developed in React to consume the Library Management API.
+
+This project was developed to introduce concepts related to the React framework and to consume the Library Management API available in the following repository: https://github.com/saynarah/Library-Management
+.
+
+
+## Rodando localmente
+
+Clone o projeto
+
+```bash
+  git clone https://github.com/saynarah/library-management-frontend 
+```
+
+Entre no diretório do projeto
+
+```bash
+  cd library-management-frontend
+```
+
+```bash
+  npm install
+```
+
+```bash
+  npm run dev
+```
+
+
+## 🔗 Links
+[![portfolio](https://img.shields.io/badge/my_portfolio-000?style=for-the-badge&logo=ko-fi&logoColor=white)](https://github.com/saynarah)
+[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saynarah-nabuco)
+
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
